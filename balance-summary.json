@@ -1,0 +1,32 @@
+{
+  "version": "8.5.0",
+  "goals": {
+    "early_level_minutes": "6-10",
+    "field_normal_ttk_basic_hits": "3-7",
+    "dungeon_boss_party_minutes": "2-4",
+    "raid_minutes": "5-9"
+  },
+  "loot": {
+    "normal_item_drop": 0.16,
+    "potion_drop": 0.2,
+    "boss_item_drop": 1.0,
+    "base_rarity": {
+      "common": 0.771,
+      "rare": 0.18,
+      "epic": 0.045,
+      "legendary": 0.004
+    }
+  },
+  "economy": {
+    "vendor_sell_rate": 0.42,
+    "potion_price": 55,
+    "shop_markup": 1.35
+  },
+  "enhancement": {
+    "max": 15,
+    "failure_destroys_item": false,
+    "pity_per_fail": 0.025,
+    "pity_max_fails": 6
+  },
+  "crit_cap": 0.65
+}

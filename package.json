@@ -1,0 +1,17 @@
+{
+  "name": "aether-online-rpg",
+  "version": "8.23.0",
+  "private": true,
+  "description": "Aether Online v8-22: cleric and spearman classes with four new advancements, skills and ultimates",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "check": "node --check server.js && node --check service-db.js && node --check public/game.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "socket.io": "4.8.3"
+  }
+}
